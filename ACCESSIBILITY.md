@@ -4,7 +4,7 @@ This statement covers AnnMarie Dittell’s portfolio website, including its main
 
 ## Accessibility goal and testing
 
-I use WCAG 2.2 Level AA as an accessibility target. A complete evaluation of the portfolio against that target is pending.
+I use WCAG 2.2 Level AA as an accessibility target. I’ve conducted accessibility testing on the Home, About, and Resume pages. This statement does not make a sitewide conformance claim.
 
 ## Report an accessibility barrier
 
